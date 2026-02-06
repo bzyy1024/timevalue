@@ -1,0 +1,22 @@
+
+
+需求:实现金融计算器
+
+参考网站：https://www.baiiplus.com/zh/,只参考功能
+
+
+
+
+前端基于nextjs react tailwindcss shadcn/ui这些框架来实现，整体要求简洁美观，功能实用，支持移动端和桌面端浏览器访问;
+有明暗主题切换功能，默认跟随系统
+
+
+
+
+部署方式: docker 部署
+
+
+
+
+
+

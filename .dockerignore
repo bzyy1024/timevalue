@@ -1,0 +1,12 @@
+node_modules
+.next
+.next/**
+dist
+.git
+.git/**
+Dockerfile
+.dockerignore
+*.log
+coverage
+venv
+*.local
